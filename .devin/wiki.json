@@ -1,0 +1,27 @@
+{
+  "message": "Hello, World!",
+  "pages": [
+    {
+      "pageNumber": 1,
+      "title": "Introduction",
+      "sections": [
+        {
+          "heading": "Greeting",
+          "content": "Hello, World! Welcome to this structured JSON document."
+        },
+        {
+          "heading": "Origin",
+          "content": "Popularized by Brian Kernighan in his 1972 B-language tutorial and the 1978 book 'The C Programming Language' co-authored with Dennis Ritchie, 'Hello, World!' serves as the standard first program for verifying compilers, runtimes, and output pipelines."
+        },
+        {
+          "heading": "Syntax Examples",
+          "snippets": {
+            "c": "#include <stdio.h>\nint main(void) { printf(\"Hello, World!\\n\"); return 0; }",
+            "python": "print(\"Hello, World!\")",
+            "javascript": "console.log(\"Hello, World!\");"
+          }
+        }
+      ]
+    }
+  ]
+}
